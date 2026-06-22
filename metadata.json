@@ -1,0 +1,6 @@
+{
+  "name": "CruiseDesk AI",
+  "description": "Enterprise-grade IT Help Desk, Incident Management, and Technical Support Operations Platform for custom hospitality and cruise organizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
